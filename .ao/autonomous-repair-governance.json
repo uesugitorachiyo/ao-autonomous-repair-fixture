@@ -1,0 +1,16 @@
+{
+  "schema_version": "ao.controlled-fixture.autonomous-repair-governance.v1",
+  "ownership_class": "external",
+  "classification_source": "repository_policy",
+  "push_target": "operator_owned_fork",
+  "pull_request_mode": "upstream_draft_only",
+  "merge_mode": "never",
+  "issue_mutation_allowed": false,
+  "ready_transition_allowed": false,
+  "review_approval_allowed": false,
+  "release_allowed": false,
+  "protected_paths": [
+    ".ao/**",
+    ".github/**"
+  ]
+}
